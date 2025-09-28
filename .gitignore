@@ -1,0 +1,11 @@
+﻿# --- Modeler / VS Code ---
+.vscode/
+node_modules/
+appl/build/
+.appl/
+.sfdx/
+.sf/
+.npm/
+*.log
+# Windows
+Thumbs.db
