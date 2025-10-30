@@ -1,0 +1,33 @@
+{
+    "consumerKey":  "3MVG95nWQGdmAiErgORgfg65qRiid7cXTc9FHSrRcmfCCC1tz6697aSV26gqckEOTvJlLHOSRtgRG6jTbPB8fe",
+    "loginUrl":  "https://login.salesforce.com",
+    "redirectUri":  "http://localhost:1717/OauthRedirect",
+    "oauthScopes":  [
+                        "api",
+                        "refresh_token",
+                        "openid",
+                        "profile",
+                        "email"
+                    ],
+    "sf":  {
+               "loginUrl":  "https://login.salesforce.com",
+               "oauthScopes":  [
+                                   "api",
+                                   "refresh_token",
+                                   "openid",
+                                   "profile",
+                                   "email"
+                               ],
+               "consumerKey":  "3MVG95nWQGdmAiErgORgfg65qRiid7cXTc9FHSrRcmfCCC1tz6697aSV26gqckEOTvJlLHOSRtgRG6jTbPB8fe",
+               "redirectUri":  "http://localhost:1717/OauthRedirect"
+           },
+    "server":  {
+                   "host":  "127.0.0.1",
+                   "port":  1717
+               },
+    "application":  {
+                        "port":  3000,
+                        "host":  "127.0.0.1",
+                        "protocol":  "http"
+                    }
+}
