@@ -1,0 +1,15 @@
+{
+    "application": {
+        "sfConsumerKey": "3MVG95nWQGdmAiErgORgfq65qRgo.WcIQKe4F0eyxWOQvLmRvhTqtjTKiOkJIoT.MGrIKWTSCeECgvnAinLvG",
+        "sfSubDomainURL": "https://login.salesforce.com/",
+        "uniqueID": "d857b831-f930-4fbd-a2b3-0b2bceea16af"
+    },
+    "server": {
+        "port": 3000,
+        "referenceImagePath": "",
+        "logLevel": "INFO"
+    },
+    "generator": {
+        "logLevel": "ERROR"
+    }
+}
